@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --landing-surface: #fbfaf7;
+  --forest-950: #081a12;
+  --forest-900: #102b20;
+  --forest-800: #173d2b;
+  --rice-50: #fffdf7;
+  --rice-100: #faf5e9;
+  --amber-500: #d77a26;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  background: var(--landing-surface);
+}
+
+@media (min-width: 1024px) {
+  html {
+    scroll-padding-top: 9.5rem;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--landing-surface);
+  color: var(--forest-900);
+  font-family: var(--font-iran-sans), Tahoma, Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #e6d3ac;
+  color: var(--forest-900);
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
